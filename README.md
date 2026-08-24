@@ -497,13 +497,7 @@ for instance, added 199 lines of config specs and 140 lines of component specs a
 
 ## 7. Demo video
 
-> **TODO — YouTube link to be added.**
->
-> ```
-> [![Product Templates demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-> ```
->
-> Replace `VIDEO_ID` in both places above with the YouTube video id.
+> **TODO — Video link to be added.**
 
 ---
 
